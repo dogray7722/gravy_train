@@ -139,6 +139,16 @@ export const POSTS: Post[] = [
     excerpt: "Riding the High Line Canal ",
     type: "video",
     videoId: "1nKOiHqOZps"
+  },
+  {
+    id: 14,
+    slug: "san-luis-valley",
+    category: "travel",
+    title: "San Luis Valley",
+    date: "2026-12-01",
+    readTime: "8 min read",
+    excerpt: "Thanksgiving Trip in South Central Colorado",
+    imageSrc: "/images/dune_cover.jpg"
   }
 ];
 
